@@ -1,0 +1,134 @@
+{
+  "versao": 1,
+  "ordem": 7,
+  "codigo": "P50-Not",
+  "laboratorio": "50A Notebooks",
+  "descricao": "Perfil de softwares para notebooks do laboratório 50A Notebooks",
+  "observacao": "Edite somente este arquivo para alterar a lista do perfil. Use ativo=false para ignorar um item.",
+  "softwares": [
+    {
+      "nome": "Microsoft Office",
+      "categoria": "Produtividade",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE"
+      ]
+    },
+    {
+      "nome": "Google Chrome",
+      "categoria": "Navegador",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+      ]
+    },
+    {
+      "nome": "Java Runtime",
+      "categoria": "Desenvolvimento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Java",
+        "C:\\Program Files (x86)\\Java",
+        "C:\\Program Files\\Eclipse Adoptium\\jre-*\\bin\\java.exe"
+      ]
+    },
+    {
+      "nome": "Trend Micro VOneAgent",
+      "categoria": "Segurança",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\Trend Micro\\Endpoint Basecamp\\modules\\vom\\modules\\UiBridgeModule\\VOneAgentConsole\\VOneAgentConsoleTray.exe"
+      ]
+    },
+    {
+      "nome": "SCCM Console",
+      "categoria": "Gerenciamento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Windows\\CCM\\RemCtrl\\CmRcService.exe"
+      ]
+    },
+    {
+      "nome": "EndNote Plug-Ins",
+      "categoria": "Referências bibliográficas",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\EndNote Plug-Ins\\Risxtd.exe"
+      ]
+    },
+    {
+      "nome": "DOSVOX",
+      "categoria": "Acessibilidade",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Winvox\\dosvox.exe"
+      ]
+    },
+    {
+      "nome": "Graph",
+      "categoria": "Matemática",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\Graph\\Graph.exe"
+      ]
+    },
+    {
+      "nome": "JASP",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\JASP\\JASPDesktop.exe"
+      ]
+    },
+    {
+      "nome": "Microsoft Power BI Desktop",
+      "categoria": "Análise de dados",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe"
+      ]
+    },
+    {
+      "nome": "Microsoft Project",
+      "categoria": "Produtividade",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINPROJ.EXE"
+      ]
+    },
+    {
+      "nome": "Microsoft Visio",
+      "categoria": "Produtividade",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\VISIO.EXE"
+      ]
+    },
+    {
+      "nome": "RStudio",
+      "categoria": "Desenvolvimento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\RStudio\\rstudio.exe"
+      ]
+    },
+    {
+      "nome": "R",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\R\\R-4.5.3\\bin\\x64\\Rgui.exe"
+      ]
+    },
+    {
+      "nome": "SPSS",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\SPSSInc\\Statistics17\\statistics.exe"
+      ]
+    }
+  ]
+}
