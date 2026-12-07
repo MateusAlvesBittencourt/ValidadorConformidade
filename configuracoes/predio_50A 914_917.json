@@ -7,12 +7,43 @@
   "observacao": "Edite somente este arquivo para alterar a lista do perfil. Use ativo=false para ignorar um item.",
   "softwares": [
     {
-      "nome": "Microsoft Office",
-      "categoria": "Produtividade",
+      "nome": "Contábil",
+      "categoria": "Contabilidade",
       "ativo": true,
       "caminhos": [
-        "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
-        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE"
+        "C:\\Contabil\\contabil.exe"
+      ]
+    },
+    {
+      "nome": "DBeaver",
+      "categoria": "Banco de Dados",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\DBeaver\\dbeaver.exe"
+      ]
+    },
+    {
+      "nome": "DOSVOX",
+      "categoria": "Acessibilidade",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Winvox\\dosvox.exe"
+      ]
+    },
+    {
+      "nome": "EndNote Plug-Ins",
+      "categoria": "Referências bibliográficas",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\EndNote Plug-Ins\\Risxtd.exe"
+      ]
+    },
+    {
+      "nome": "GeoDa",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\GeoDa Software\\GeoDa.exe"
       ]
     },
     {
@@ -22,6 +53,14 @@
       "caminhos": [
         "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
         "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+      ]
+    },
+    {
+      "nome": "JASP",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\JASP\\JASPDesktop.exe"
       ]
     },
     {
@@ -35,51 +74,20 @@
       ]
     },
     {
-      "nome": "Trend Micro VOneAgent",
-      "categoria": "Segurança",
+      "nome": "Mendeley Desktop",
+      "categoria": "Referências",
       "ativo": true,
       "caminhos": [
-        "C:\\Program Files (x86)\\Trend Micro\\Endpoint Basecamp\\modules\\vom\\modules\\UiBridgeModule\\VOneAgentConsole\\VOneAgentConsoleTray.exe"
+        "C:\\Program Files (x86)\\Mendeley Desktop\\MendeleyDesktop.exe"
       ]
     },
     {
-      "nome": "SCCM Console",
-      "categoria": "Gerenciamento",
+      "nome": "Microsoft Office",
+      "categoria": "Produtividade",
       "ativo": true,
       "caminhos": [
-        "C:\\Windows\\CCM\\RemCtrl\\CmRcService.exe"
-      ]
-    },
-    {
-      "nome": "EndNote Plug-Ins",
-      "categoria": "Referências bibliográficas",
-      "ativo": true,
-      "caminhos": [
-        "C:\\Program Files (x86)\\EndNote Plug-Ins\\Risxtd.exe"
-      ]
-    },
-    {
-      "nome": "DOSVOX",
-      "categoria": "Acessibilidade",
-      "ativo": true,
-      "caminhos": [
-        "C:\\Winvox\\dosvox.exe"
-      ]
-    },
-    {
-      "nome": "Graph",
-      "categoria": "Matemática",
-      "ativo": true,
-      "caminhos": [
-        "C:\\Program Files (x86)\\Graph\\Graph.exe"
-      ]
-    },
-    {
-      "nome": "JASP",
-      "categoria": "Estatística",
-      "ativo": true,
-      "caminhos": [
-        "C:\\Program Files (x86)\\JASP\\JASPDesktop.exe"
+        "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE"
       ]
     },
     {
@@ -99,19 +107,11 @@
       ]
     },
     {
-      "nome": "Microsoft Visio",
-      "categoria": "Produtividade",
-      "ativo": true,
-      "caminhos": [
-        "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\VISIO.EXE"
-      ]
-    },
-    {
-      "nome": "RStudio",
+      "nome": "Python",
       "categoria": "Desenvolvimento",
       "ativo": true,
       "caminhos": [
-        "C:\\Program Files\\RStudio\\rstudio.exe"
+        "C:\\Program Files\\PyManager\\python.exe"
       ]
     },
     {
@@ -123,11 +123,67 @@
       ]
     },
     {
+      "nome": "RStudio",
+      "categoria": "Desenvolvimento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\RStudio\\rstudio.exe"
+      ]
+    },
+    {
+      "nome": "SCCM Console",
+      "categoria": "Gerenciamento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Windows\\CCM\\RemCtrl\\CmRcService.exe"
+      ]
+    },
+    {
       "nome": "SPSS",
       "categoria": "Estatística",
       "ativo": true,
       "caminhos": [
         "C:\\Program Files (x86)\\SPSSInc\\Statistics17\\statistics.exe"
+      ]
+    },
+    {
+      "nome": "Stata 12 SE",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Stata12\\StataSE-64.exe"
+      ]
+    },
+    {
+      "nome": "StataNow 19 BE",
+      "categoria": "Estatística",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\StataNow19\\StataBE-64.exe"
+      ]
+    },
+    {
+      "nome": "Trend Micro VOneAgent",
+      "categoria": "Segurança",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files (x86)\\Trend Micro\\Endpoint Basecamp\\modules\\vom\\modules\\UiBridgeModule\\VOneAgentConsole\\VOneAgentConsoleTray.exe"
+      ]
+    },
+    {
+      "nome": "Visual Studio Code",
+      "categoria": "Desenvolvimento",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Microsoft VS Code\\Code.exe"
+      ]
+    },
+    {
+      "nome": "Zotero",
+      "categoria": "Referências",
+      "ativo": true,
+      "caminhos": [
+        "C:\\Program Files\\Zotero\\zotero.exe"
       ]
     }
   ]
