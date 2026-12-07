@@ -2,7 +2,7 @@
   "versao": 1,
   "ordem": 7,
   "codigo": "P50-Not",
-  "laboratorio": "50A Notebooks",
+  "laboratorio": "Predio 50A Notebooks",
   "descricao": "Perfil de softwares para notebooks do laboratório 50A Notebooks",
   "observacao": "Edite somente este arquivo para alterar a lista do perfil. Use ativo=false para ignorar um item.",
   "softwares": [
